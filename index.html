@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehul Sedhra — AI & ML Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <nav>
+    <span class="nav-logo">MS/</span>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">
+        <span class="theme-toggle-thumb">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </span>
+      </button>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+    </div>
+  </nav>
+
+
+  <div class="hero">
+    <canvas id="neural-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">AI & ML Engineer · CSE Student · LPU</p>
+      <h1 class="hero-name">Mehul<br /><span>Sedhra</span></h1>
+      <p class="hero-tagline">Building intelligent systems at the intersection of AI, machine learning, and modern web development.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="mehul-sedhra-resume.pdf" download class="btn-ghost btn-resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume
+        </a>
+        <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/mehul-sedhra" target="_blank" rel="noopener noreferrer" class="btn-ghost">LinkedIn ↗</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-stat">
+          <strong>15+</strong>
+          <span>AI, ML, and web applications completed</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4.8/5</strong>
+          <span>Design and implementation quality across recent projects</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Fast</strong>
+          <span>Clean, responsive interfaces built for real-world use</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <p class="section-label reveal">About</p>
+    <h2 class="section-title reveal">Focused on scalable AI, intelligent UX, and modern engineering</h2>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        I solve problems by combining machine learning with clean frontend experiences. From data-driven models to polished product interfaces, my work is designed to feel fast, intuitive, and ready for deployment.
+      </div>
+      <div class="highlight-card reveal">
+        <strong>AI Products</strong>
+        <span>Experience delivering chatbots, prediction engines, and intelligent tools using Python, NLP, and modern API workflows.</span>
+      </div>
+      <div class="highlight-card reveal">
+        <strong>Modern Frontend</strong>
+        <span>Building responsive applications with component-driven architecture, animation, and accessible UI patterns.</span>
+      </div>
+      <div class="highlight-card reveal">
+        <strong>Continuous Learning</strong>
+        <span>Committed to growing through certifications, hackathons, and collaborative student ambassador initiatives.</span>
+      </div>
+    </div>
+  </section>
+
+ <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-label reveal">Capabilities</p>
+    <h2 class="section-title reveal">Skills Summary</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-title">Languages</div>
+        <div class="skill-tags">
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">C</span>
+          <span class="tag">C++</span>
+          <span class="tag">Java</span>
+          <span class="tag">SQL</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-title">Frameworks, Libraries & Tools</div>
+        <div class="skill-tags">
+          <span class="tag">NumPy</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">Matplotlib</span>
+          <span class="tag">React.js</span>
+          <span class="tag">Tkinter</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">APIs</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-title">Domains</div>
+        <div class="skill-tags">
+          <span class="tag green">Artificial Intelligence</span>
+          <span class="tag green">Machine Learning</span>
+          <span class="tag green">NLP</span>
+          <span class="tag green">Web Development</span>
+          <span class="tag green">Operating Systems</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-title">Soft Skills</div>
+        <div class="skill-tags">
+          <span class="tag green">Problem Solving</span>
+          <span class="tag green">Teamwork</span>
+          <span class="tag green">Leadership</span>
+          <span class="tag green">Adaptability</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-label reveal">Work</p>
+    <h2 class="section-title reveal">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <span class="project-year">Mar 2026</span>
+          <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+        </div>
+        <div class="project-name">AI Math Solver Chatbot</div>
+        <p class="project-desc">Engineered an AI-powered chatbot solving mathematical problems via external API integration. Designed NLP-based conversational flow for step-by-step math queries and iteratively optimized real-time response accuracy.</p>
+        <div class="project-tech">
+          <span class="tech-pill">API Integration</span>
+          <span class="tech-pill">NLP</span>
+          <span class="tech-pill">AI</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <span class="project-year">Mar 2026</span>
+          <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+        </div>
+        <div class="project-name">AI Fragmentation Tool</div>
+        <p class="project-desc">Built and deployed an OS-based AI fragmentation tool leveraging Claude's API for intelligent data processing. Applied AI-assisted logic for fragmentation analysis and recommendations with a responsive visualization UI.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Claude API</span>
+          <span class="tech-pill">Operating Systems</span>
+          <span class="tech-pill">Frontend Development</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <span class="project-year">Oct 2025</span>
+          <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+        </div>
+        <div class="project-name">Car Price Predictor</div>
+        <p class="project-desc">Trained a machine learning regression model predicting car prices from brand, mileage, year, and condition. Tuned performance through data preprocessing, feature engineering, cross-validation, and RMSE / R² evaluation.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Machine Learning</span>
+          <span class="tech-pill">Regression</span>
+          <span class="tech-pill">Data Preprocessing</span>
+          <span class="tech-pill">Feature Engineering</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <span class="project-year">Oct 2025</span>
+          <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+        </div>
+        <div class="project-name">E-Commerce Website</div>
+        <p class="project-desc">Designed and developed a fully functional e-commerce web application for browsing and purchasing clothing items, with responsive UI, product listing, cart functionality, and checkout flow using vanilla JavaScript.</p>
+        <div class="project-tech">
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Responsive UI</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training">
+    <p class="section-label reveal">Coursework</p>
+    <h2 class="section-title reveal">Training</h2>
+    <div class="training-card reveal">
+      <div class="training-header">
+        <div>
+          <div class="training-title">Data Structure and Algorithms</div>
+          <div class="training-platform">NPTEL</div>
+        </div>
+        <div class="edu-year">Jun 2026 – Jul 2026</div>
+      </div>
+      <ul class="training-points">
+        <li>Completed a comprehensive Data Structures and Algorithms (DSA) course from NPTEL.</li>
+        <li>Gained knowledge of Arrays, Linked Lists, Stacks, Queues, Trees, Heaps, and Graphs.</li>
+        <li>Developed proficiency in Searching and Sorting algorithms.</li>
+      </ul>
+      <div class="project-tech">
+        <span class="tech-pill">NPTEL</span>
+        <span class="tech-pill">DSA</span>
+        <span class="tech-pill">C++</span>
+        <span class="tech-pill">Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <p class="section-label reveal">Background</p>
+    <h2 class="section-title reveal">Education</h2>
+    <div class="edu-list">
+      <div class="edu-item reveal">
+        <div>
+          <div class="edu-degree">Bachelor of Technology – Computer Science Engineering (CGPA: 7.2)</div>
+          <div class="edu-institution">Lovely Professional University, Phagwara, Punjab</div>
+        </div>
+        <div class="edu-year">Since Aug 2024</div>
+      </div>
+      <div class="edu-item reveal">
+        <div>
+          <div class="edu-degree">Intermediate – 12th Standard (79%)</div>
+          <div class="edu-institution">Army Public School, Janglot, Kathua, J&K</div>
+        </div>
+        <div class="edu-year">Jun 2022 – Mar 2023</div>
+      </div>
+      <div class="edu-item reveal">
+        <div>
+          <div class="edu-degree">10th Standard (85%)</div>
+          <div class="edu-institution">Army Public School, Janglot, Kathua, J&K</div>
+        </div>
+        <div class="edu-year">Jun 2020 – Mar 2021</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <p class="section-label reveal">Credentials</p>
+    <h2 class="section-title reveal">Certifications & Achievements</h2>
+    <div class="cert-list">
+      <div class="cert-item reveal">
+        <div class="cert-icon">MS</div>
+        <div class="cert-body">
+          <span class="cert-name">Microsoft Learn Student Ambassador (MLSA)</span>
+          <span class="cert-meta">Microsoft</span>
+        </div>
+        <span class="cert-date">Mar 2024</span>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">C</div>
+        <div class="cert-body">
+          <span class="cert-name">C Programming Certification</span>
+          <span class="cert-meta">Coursera</span>
+        </div>
+        <span class="cert-date">Jul 2025</span>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">J</div>
+        <div class="cert-body">
+          <span class="cert-name">Java Programming Certification</span>
+          <span class="cert-meta">Infosys Springboard</span>
+        </div>
+        <span class="cert-date">Feb 2025</span>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">C+</div>
+        <div class="cert-body">
+          <span class="cert-name">C++ Programming Certification</span>
+          <span class="cert-meta">SkillEra</span>
+        </div>
+        <span class="cert-date">Oct 2025</span>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">🏆</div>
+        <div class="cert-body">
+          <span class="cert-name">24-Hour MLSA Hackathon</span>
+          <span class="cert-meta">Lovely Professional University, Jalandhar, Punjab</span>
+        </div>
+        <span class="cert-date">Achievement</span>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">AI</div>
+        <div class="cert-body">
+          <span class="cert-name">AI & ML Workshop</span>
+          <span class="cert-meta">Conducted by IIT Roorkee</span>
+        </div>
+        <span class="cert-date">Achievement</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label reveal">Get in Touch</p>
+    <h2 class="section-title reveal">Contact</h2>
+    <div class="contact-row reveal">
+      <a href="tel:+919541683513" class="contact-card">
+        <span class="contact-dot"></span>
+        +91-9541683513
+      </a>
+      <a href="mailto:mehulsedhra123@gmail.com" class="contact-card">
+        <span class="contact-dot"></span>
+        mehulsedhra123@gmail.com
+      </a>
+      <a href="https://www.linkedin.com/in/mehul-sedhra" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-dot"></span>
+        linkedin.com/in/mehul-sedhra
+      </a>
+      <a href="https://github.com/MehulSedhra07" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-dot"></span>
+        github.com/MehulSedhra07
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Mehul Sedhra's Resume — Built with intention.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
